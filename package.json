@@ -1,0 +1,13 @@
+{
+  "name": "kubejs-js-project",
+  "version": "1.0.0",
+  "description": "KubeJS JavaScript project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "eslint src/**/*.js"
+  },
+  "devDependencies": {
+    "eslint": "^8.48.0"
+  }
+}
